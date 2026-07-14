@@ -1,0 +1,13 @@
+name: field_app_2026
+title: field_app_2026
+username: hudsonicus
+account: hudsonicus
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17563722
+bundleId: 12265873
+url: https://hudsonicus.shinyapps.io/field_app_2026/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .RData|app_temp.R|archives/app.file_v1.rds|prepare_data.R|temp_server_test.R|temp_server_test2.R
